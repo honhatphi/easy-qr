@@ -98,11 +98,62 @@ EasyQR/
 
 ## 🖨️ Cài đặt QZ Tray (tùy chọn)
 
-Để sử dụng tính năng in trực tiếp:
+QZ Tray cho phép in trực tiếp từ trình duyệt mà không cần hiện hộp thoại Print.
+
+### Yêu cầu
+
+- **Java Runtime Environment (JRE)**: >= 8 hoặc >= 11 (khuyến nghị)
+  - QZ Tray cần Java để chạy
+  - Tải Java: [https://adoptium.net/](https://adoptium.net/) (miễn phí)
+
+### Các bước cài đặt
+
+#### Bước 1: Cài đặt Java
+
+**Windows:**
+1. Tải [Adoptium JRE](https://adoptium.net/) (chọn phiên bản LTS, ví dụ: Temurin 11 hoặc 17)
+2. Chạy file cài đặt `.msi`
+3. Kiểm tra cài đặt:
+   ```bash
+   java -version
+   ```
+
+**macOS:**
+```bash
+# Sử dụng Homebrew
+brew install --cask temurin
+```
+
+**Linux (Ubuntu/Debian):**
+```bash
+sudo apt update
+sudo apt install openjdk-11-jre
+```
+
+#### Bước 2: Cài đặt QZ Tray
 
 1. Tải QZ Tray từ [https://qz.io/download/](https://qz.io/download/)
-2. Cài đặt và chạy QZ Tray
-3. Cho phép kết nối khi được hỏi trong trình duyệt
+2. Chạy file cài đặt:
+   - **Windows**: `qz-tray-2.2.x.exe`
+   - **macOS**: `qz-tray-2.2.x.pkg`
+   - **Linux**: `qz-tray-2.2.x.run`
+3. Làm theo hướng dẫn cài đặt
+
+#### Bước 3: Kết nối với ứng dụng
+
+1. Khởi động QZ Tray (icon sẽ xuất hiện ở system tray)
+2. Mở EasyQR và vào trang **Settings**
+3. Click **"Connect to QZ Tray"**
+4. Chấp nhận yêu cầu kết nối từ QZ Tray (popup sẽ hiện lên)
+5. Chọn máy in và bắt đầu in
+
+### Xử lý lỗi thường gặp
+
+| Lỗi | Nguyên nhân | Cách khắc phục |
+|-----|-------------|----------------|
+| "QZ Tray is not running" | QZ Tray chưa khởi động | Khởi động QZ Tray từ Start Menu |
+| "Java not found" | Chưa cài Java | Cài đặt Java JRE |
+| "Connection refused" | Firewall chặn | Cho phép QZ Tray trong Firewall |
 
 ## 📝 Scripts có sẵn
 
